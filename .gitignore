@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+logs/
+*.log
+*token*
+!vizio/vizio.py
+.env
+config.json
+*.plist
+!launchd/*.plist.template
+.DS_Store
